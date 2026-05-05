@@ -1,0 +1,217 @@
+{
+  "CE": {
+    "loss_fn": "CE",
+    "config": {
+      "n_pca": 128,
+      "epochs": 100,
+      "lr": 0.001,
+      "weight_decay": 1e-06,
+      "batch_size": 64,
+      "train_rate": 0.3,
+      "val_rate": 0.1
+    },
+    "best_checkpoint": {
+      "epoch": 89,
+      "val_accuracy": 0.88,
+      "val_recall": 0.9235
+    },
+    "test_metrics": {
+      "overall_accuracy": 0.9015,
+      "macro_recall": 0.8925,
+      "macro_f1": 0.906,
+      "weighted_f1": 0.9007,
+      "kappa": 0.8875
+    },
+    "per_class_recall": {
+      "Alfalfa": 0.8696,
+      "Corn-notill": 0.9111,
+      "Corn-mintill": 0.7482,
+      "Corn": 0.8017,
+      "Grass-pasture": 0.9275,
+      "Grass-trees": 0.9904,
+      "Grass-pasture-mowed": 0.9286,
+      "Hay-windrowed": 1.0,
+      "Oats": 0.7,
+      "Soybean-notill": 0.8745,
+      "Soybean-mintill": 0.8823,
+      "Soybean-clean": 0.9241,
+      "Wheat": 1.0,
+      "Woods": 0.9731,
+      "Buildings-Grass-Trees-Drives": 0.8031,
+      "Stone-Steel-Towers": 0.9462
+    },
+    "inference_time_ms": 1604.35
+  },
+  "DL": {
+    "loss_fn": "DL",
+    "config": {
+      "n_pca": 128,
+      "epochs": 100,
+      "lr": 0.001,
+      "weight_decay": 1e-06,
+      "batch_size": 64,
+      "train_rate": 0.3,
+      "val_rate": 0.1
+    },
+    "best_checkpoint": {
+      "epoch": 44,
+      "val_accuracy": 0.8312,
+      "val_recall": 0.7653
+    },
+    "test_metrics": {
+      "overall_accuracy": 0.847,
+      "macro_recall": 0.7626,
+      "macro_f1": 0.758,
+      "weighted_f1": 0.8432,
+      "kappa": 0.8249
+    },
+    "per_class_recall": {
+      "Alfalfa": 0.0,
+      "Corn-notill": 0.8782,
+      "Corn-mintill": 0.6241,
+      "Corn": 0.7553,
+      "Grass-pasture": 0.911,
+      "Grass-trees": 0.9767,
+      "Grass-pasture-mowed": 0.9643,
+      "Hay-windrowed": 0.9916,
+      "Oats": 0.0,
+      "Soybean-notill": 0.7459,
+      "Soybean-mintill": 0.8375,
+      "Soybean-clean": 0.8533,
+      "Wheat": 1.0,
+      "Woods": 0.9407,
+      "Buildings-Grass-Trees-Drives": 0.7979,
+      "Stone-Steel-Towers": 0.9247
+    },
+    "inference_time_ms": 838.45
+  },
+  "FL": {
+    "loss_fn": "FL",
+    "config": {
+      "n_pca": 128,
+      "epochs": 100,
+      "lr": 0.001,
+      "weight_decay": 1e-06,
+      "batch_size": 64,
+      "train_rate": 0.3,
+      "val_rate": 0.1
+    },
+    "best_checkpoint": {
+      "epoch": 64,
+      "val_accuracy": 0.8732,
+      "val_recall": 0.9207
+    },
+    "test_metrics": {
+      "overall_accuracy": 0.883,
+      "macro_recall": 0.8883,
+      "macro_f1": 0.8908,
+      "weighted_f1": 0.8827,
+      "kappa": 0.8668
+    },
+    "per_class_recall": {
+      "Alfalfa": 0.8913,
+      "Corn-notill": 0.9111,
+      "Corn-mintill": 0.7313,
+      "Corn": 0.8228,
+      "Grass-pasture": 0.9337,
+      "Grass-trees": 0.9822,
+      "Grass-pasture-mowed": 0.9286,
+      "Hay-windrowed": 0.9916,
+      "Oats": 0.7,
+      "Soybean-notill": 0.8313,
+      "Soybean-mintill": 0.8363,
+      "Soybean-clean": 0.914,
+      "Wheat": 1.0,
+      "Woods": 0.9478,
+      "Buildings-Grass-Trees-Drives": 0.8549,
+      "Stone-Steel-Towers": 0.9355
+    },
+    "inference_time_ms": 1570.48
+  },
+  "UFL": {
+    "loss_fn": "UFL",
+    "config": {
+      "n_pca": 128,
+      "epochs": 100,
+      "lr": 0.001,
+      "weight_decay": 1e-06,
+      "batch_size": 64,
+      "train_rate": 0.3,
+      "val_rate": 0.1
+    },
+    "best_checkpoint": {
+      "epoch": 14,
+      "val_accuracy": 0.8283,
+      "val_recall": 0.711
+    },
+    "test_metrics": {
+      "overall_accuracy": 0.8496,
+      "macro_recall": 0.7422,
+      "macro_f1": 0.7652,
+      "weighted_f1": 0.8463,
+      "kappa": 0.8281
+    },
+    "per_class_recall": {
+      "Alfalfa": 0.5435,
+      "Corn-notill": 0.8557,
+      "Corn-mintill": 0.6663,
+      "Corn": 0.5148,
+      "Grass-pasture": 0.9234,
+      "Grass-trees": 0.9849,
+      "Grass-pasture-mowed": 0.2857,
+      "Hay-windrowed": 0.9979,
+      "Oats": 0.0,
+      "Soybean-notill": 0.8107,
+      "Soybean-mintill": 0.8411,
+      "Soybean-clean": 0.86,
+      "Wheat": 1.0,
+      "Woods": 0.951,
+      "Buildings-Grass-Trees-Drives": 0.7254,
+      "Stone-Steel-Towers": 0.914
+    },
+    "inference_time_ms": 846.49
+  },
+  "DDFL": {
+    "loss_fn": "DDFL",
+    "config": {
+      "n_pca": 128,
+      "epochs": 100,
+      "lr": 0.001,
+      "weight_decay": 1e-06,
+      "batch_size": 64,
+      "train_rate": 0.3,
+      "val_rate": 0.1
+    },
+    "best_checkpoint": {
+      "epoch": 64,
+      "val_accuracy": 0.8654,
+      "val_recall": 0.8871
+    },
+    "test_metrics": {
+      "overall_accuracy": 0.8849,
+      "macro_recall": 0.8979,
+      "macro_f1": 0.8946,
+      "weighted_f1": 0.8844,
+      "kappa": 0.8689
+    },
+    "per_class_recall": {
+      "Alfalfa": 0.8913,
+      "Corn-notill": 0.909,
+      "Corn-mintill": 0.7048,
+      "Corn": 0.8017,
+      "Grass-pasture": 0.9337,
+      "Grass-trees": 0.9863,
+      "Grass-pasture-mowed": 0.9286,
+      "Hay-windrowed": 0.9979,
+      "Oats": 0.85,
+      "Soybean-notill": 0.8529,
+      "Soybean-mintill": 0.8452,
+      "Soybean-clean": 0.9123,
+      "Wheat": 1.0,
+      "Woods": 0.9462,
+      "Buildings-Grass-Trees-Drives": 0.8497,
+      "Stone-Steel-Towers": 0.957
+    },
+    "inference_time_ms": 962.26
+  }
+}
